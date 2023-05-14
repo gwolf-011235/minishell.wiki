@@ -8,3 +8,8 @@
 # Testing
 
 * Tester: https://github.com/zstenger93/42_minishell_tester
+
+
+# Compilation
+
+* Auto-Dependecy Generation in makefile: https://make.mad-scientist.net/papers/advanced-auto-dependency-generation/
