@@ -5,3 +5,6 @@ Welcome to the minishell wiki!
 
 
 [[Resources]]
+
+
+[[Environment]]
