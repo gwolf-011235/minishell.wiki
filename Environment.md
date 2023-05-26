@@ -2,4 +2,4 @@
 
 The environment is imported from extern char **environ ([MAN page](https://man7.org/linux/man-pages/man7/environ.7.html)).
 
-It is then saved in a generated hash table. The hash table uses external chaining. See Video in the resources.
+It is then saved in a generated hash table. The hash table uses external chaining. See Video in [[Resources]].
