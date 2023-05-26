@@ -13,3 +13,10 @@
 # Compilation
 
 * Auto-Dependecy Generation in makefile: https://make.mad-scientist.net/papers/advanced-auto-dependency-generation/
+
+
+# Environment
+
+## Hash Table
+
+* Youtube Video Jacob Sorber - Understanding and implementing a Hash Table (in C): https://youtu.be/2Ti5yvumFTU
