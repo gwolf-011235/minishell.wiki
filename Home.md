@@ -8,3 +8,6 @@ Welcome to the minishell wiki!
 
 
 [[Environment]]
+
+
+[[Fancy Stuff]]
