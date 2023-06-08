@@ -20,3 +20,8 @@
 ## Hash Table
 
 * Youtube Video Jacob Sorber - Understanding and implementing a Hash Table (in C): https://youtu.be/2Ti5yvumFTU
+
+
+# GitHub Actions
+
+* Action to generate Doxygen docs: https://github.com/DenverCoder1/doxygen-github-pages-action
